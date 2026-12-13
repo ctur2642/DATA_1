@@ -1,0 +1,5 @@
+model,val_roc_auc,val_pr_auc,val_log_loss,val_brier_score,val_accuracy,val_f1,test_roc_auc,test_pr_auc,test_log_loss,test_brier_score,test_accuracy,test_f1
+1_Naive_Lift_Prior,0.5845,0.6348,0.6666,0.2369,0.6,0.6809,0.5774,0.6293,0.6696,0.2384,0.5913,0.6734
+2_Logistic_Regression,0.6524,0.7116,0.6431,0.2259,0.6304,0.7197,0.649,0.7087,0.6454,0.227,0.6264,0.7138
+3_Random_Forest,0.6645,0.7251,0.637,0.2232,0.6353,0.7157,0.6631,0.7232,0.6382,0.2237,0.6338,0.714
+4_LightGBM_Full,0.6727,0.7318,0.6319,0.2209,0.642,0.7194,0.6725,0.7315,0.6322,0.2211,0.6401,0.7167

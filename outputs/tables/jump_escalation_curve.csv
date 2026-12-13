@@ -1,0 +1,13 @@
+lift_type,jump_pattern,pattern_order,n_attempts,make_rate
+Bench,1. Conservative (<=0.5x),1,312524,0.5008447351243425
+Bench,2. Standard (0.5x-1.0x),2,495130,0.5117161149597076
+Bench,3. Escalating (1.0x-1.5x),3,49152,0.4458414713541667
+Bench,4. Hero Jump (>1.5x),4,42077,0.4183520688261996
+Deadlift,1. Conservative (<=0.5x),1,262226,0.587405520428943
+Deadlift,2. Standard (0.5x-1.0x),2,591788,0.6639506039324894
+Deadlift,3. Escalating (1.0x-1.5x),3,102328,0.6333750293174889
+Deadlift,4. Hero Jump (>1.5x),4,50162,0.6067142458434671
+Squat,1. Conservative (<=0.5x),1,232428,0.6305995835269417
+Squat,2. Standard (0.5x-1.0x),2,548214,0.695824988052111
+Squat,3. Escalating (1.0x-1.5x),3,78081,0.6833160435957532
+Squat,4. Hero Jump (>1.5x),4,48786,0.6547575124010987
